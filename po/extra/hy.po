@@ -8,32 +8,37 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-01 16:22+0000\n"
-"PO-Revision-Date: 2018-12-10 14:23-0800\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-01 19:05+0000\n"
+"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
+"Language-Team: Armenian <https://l10n.elementaryos.org/projects/settings/"
+"parental-controls-plug-extra/hy/>\n"
 "Language: hy\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.5\n"
 
 #: data/screentime-limits.metainfo.xml.in:10
 msgid "Screen Time & Limits Settings"
-msgstr ""
+msgstr "Էկրանի ժամանակի և սահմանափակումների կարգավորումներ"
 
 #: data/screentime-limits.metainfo.xml.in:11
 msgid "Configure time limits and restrict application usage"
 msgstr ""
+"Կարգավորել ժամանակի սահմանափակումներն և սահմանափակել հավելվածների "
+"օգտագործումը"
 
 #: data/screentime-limits.metainfo.xml.in:26
 msgid "elementary, Inc."
-msgstr ""
+msgstr "elementary, Inc."
 
 #: data/screentime-limits.metainfo.xml.in:34
 #: data/screentime-limits.metainfo.xml.in:46
 #: data/screentime-limits.metainfo.xml.in:59
 #: data/screentime-limits.metainfo.xml.in:74
 msgid "Minor updates:"
-msgstr ""
+msgstr "Փոքր թարմացումներ՝"
 
 #: data/screentime-limits.metainfo.xml.in:36
 #: data/screentime-limits.metainfo.xml.in:49
@@ -42,66 +47,71 @@ msgstr ""
 #: data/screentime-limits.metainfo.xml.in:85
 #: data/screentime-limits.metainfo.xml.in:97
 msgid "Updated translations"
-msgstr ""
+msgstr "Թարմացված թարգմանություններ"
 
 #: data/screentime-limits.metainfo.xml.in:48
 msgid "Improve screen reader accessibility"
-msgstr ""
+msgstr "Բարելավվել է էկրանի ընթերցիչի հասանելիությունը"
 
 #: data/screentime-limits.metainfo.xml.in:68
 msgid "Fixes:"
-msgstr ""
+msgstr "Շտկումներ՝"
 
 #: data/screentime-limits.metainfo.xml.in:70
 msgid ""
 "Set default Screen Time from midnight to midnight to prevent accidental "
 "lockouts"
 msgstr ""
+"Պատահական կողպումներից խուսափելու համար էկրանի ժամանակի լռելյայն միջակայքը "
+"սահմանվել է կեսգիշերից կեսգիշեր"
 
 #: data/screentime-limits.metainfo.xml.in:71
 msgid "Improve reliability of app blocking"
-msgstr ""
+msgstr "Բարելավվել է հավելվածների արգելափակման հուսալիությունը"
 
 #: data/screentime-limits.metainfo.xml.in:72
 msgid "Support blocking Flatpak apps"
-msgstr ""
+msgstr "Ավելացվել է Flatpak հավելվածների արգելափակման աջակցություն"
 
 #: data/screentime-limits.metainfo.xml.in:76
 msgid "Clarify how Screen Time limits work and when they take effect"
 msgstr ""
+"Պարզաբանվել է, թե ինչպես են աշխատում էկրանի ժամանակի սահմանափակումներն և երբ "
+"են ուժի մեջ մտնում"
 
 #: data/screentime-limits.metainfo.xml.in:77
 msgid "New colorful avatar fallback"
-msgstr ""
+msgstr "Նոր գունավոր պահուստային ավատար"
 
 #: data/screentime-limits.metainfo.xml.in:91
 msgid "Rename to Screen Time & Limits"
-msgstr ""
+msgstr "Վերանվանվել է «Էկրանի ժամանակ և սահմանափակումներ»"
 
 #: data/screentime-limits.metainfo.xml.in:92
 msgid "Show your own account"
-msgstr ""
+msgstr "Ապահովվել է Ձեր սեփական հաշվի ցուցադրումը"
 
 #: data/screentime-limits.metainfo.xml.in:93
 msgid "Redesign the app chooser"
-msgstr ""
+msgstr "Վերաձևավորվել է հավելվածի ընտրիչը"
 
 #: data/screentime-limits.metainfo.xml.in:94
 msgid "Redesign the Screen Time view"
-msgstr ""
+msgstr "Վերաձևավորվել է «Էկրանի ժամանակ» տեսքը"
 
 #: data/screentime-limits.metainfo.xml.in:95
 msgid "Fix an issue with removing URLs from restricted websites"
-msgstr ""
+msgstr "Շտկվել է սահմանափակված կայքերից URL-ները հեռացնելու խնդիրը"
 
 #: data/screentime-limits.metainfo.xml.in:96
 msgid "Reliably apply time restrictions"
-msgstr ""
+msgstr "Ապահովվել է ժամանակի սահմանափակումների հուսալի կիրառումը"
 
 #: data/screentime-limits.policy.in:10
 msgid "Manage Screen Time and Limits"
-msgstr ""
+msgstr "Կառավարել էկրանի ժամանակն ու սահմանափակումները"
 
 #: data/screentime-limits.policy.in:11
 msgid "Authentication is required to change Screen Time and Limits"
 msgstr ""
+"Էկրանի ժամանակն ու սահմանափակումները փոխելու համար անհրաժեշտ է նույնականացում"
