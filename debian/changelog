@@ -1,3 +1,9 @@
+io.elementary.settings.screentime-limits (8.0.2) noble; urgency=medium
+
+  * Release 8.0.2 (#223)
+
+ -- elementary <builds@elementary.io>  Tue, 08 Dec 2026 19:09:10 +0000
+
 io.elementary.settings.screentime-limits (8.0.1) noble; urgency=medium
 
   * Release 8.0.1 (#201)
