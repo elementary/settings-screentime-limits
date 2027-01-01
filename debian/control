@@ -18,7 +18,7 @@ Build-Depends: debhelper-compat (= 13),
                systemd-dev,
                valac (>= 0.34.1)
 Standards-Version: 4.1.1
-Homepage: https://github.com/elementary/switchboard-plug-parental-controls
+Homepage: https://github.com/elementary/settings-screentime-limits
 
 Package: io.elementary.settings.screentime-limits
 Architecture: any
